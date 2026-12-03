@@ -164,6 +164,12 @@ O projeto utiliza a estrutura institucional da Universidade Federal Rural do Rio
 
 Os perfis pessoais, projetos, vínculos e produções acadêmicas apresentados são fictícios e foram elaborados exclusivamente para fins acadêmicos.
 
+## Integrantes
+
+- Rychard da Silva Santana
+- Thiago Janine Dias do Nascimento
+- Victor Hugo Barbosa
+
 ## Licença
 
 Os dados e a ontologia produzidos para este projeto são disponibilizados sob a licença [Creative Commons CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/).
